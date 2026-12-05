@@ -75,6 +75,8 @@ per identificare personalmente i visitatori,
 per finalità pubblicitarie o per profilazione
 commerciale.
 
+Le statistiche di navigazione vengono conservate per 365 giorni, trascorsi i quali vengono eliminate automaticamente.
+
 Per ulteriori informazioni:
 
 - [GoatCounter Privacy Policy](https://www.goatcounter.com/help/privacy)
