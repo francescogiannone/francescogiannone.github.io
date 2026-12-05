@@ -1,14 +1,12 @@
 
 ---
-title: About
-icon: fas fa-user
+icon: fas fa-info-circle
 order: 4
 ---
 
 ## Chi sono
 
-Sono Francesco Giannone, laureato magistrale in Sicurezza Informatica
-e professionista nel settore della cybersecurity.
+Sono Francesco Giannone, laureato magistrale in Sicurezza Informatica e professionista nel settore della cybersecurity.
 
 I miei principali ambiti di interesse e approfondimento tecnico sono:
 
@@ -21,14 +19,9 @@ I miei principali ambiti di interesse e approfondimento tecnico sono:
 
 ## Il portfolio
 
-Questo spazio nasce come progetto personale di ricerca,
-approfondimento tecnico e sperimentazione nel campo
-della sicurezza informatica.
+Questo spazio nasce come progetto personale di ricerca, approfondimento tecnico e sperimentazione nel campo della sicurezza informatica.
 
-L'obiettivo è documentare metodologie investigative,
-analizzare tecniche di attacco, sviluppare strategie
-di rilevamento e approfondire le misure di difesa
-delle organizzazioni.
+L'obiettivo è documentare metodologie investigative, analizzare tecniche di attacco, sviluppare strategie di rilevamento e approfondire le misure di difesa delle organizzazioni.
 
 ## Metodologia
 
@@ -43,20 +36,15 @@ Ogni progetto segue alcuni principi fondamentali:
 
 ## Riservatezza
 
-I contenuti pubblicati rappresentano attività di ricerca
-indipendente e personale.
+I contenuti pubblicati rappresentano attività di ricerca indipendente e personale.
 
-Non vengono utilizzati dati riservati, documenti,
-configurazioni o evidenze appartenenti al mio datore di lavoro.
+Non vengono utilizzati dati riservati, documenti, configurazioni o evidenze appartenenti al mio datore di lavoro.
 
-Le organizzazioni fittizie, le simulazioni e i dati sintetici
-sono esplicitamente identificati come tali.
+Le organizzazioni fittizie, le simulazioni e i dati sintetici sono esplicitamente identificati come tali.
 
 ## Obiettivi
 
-Consolidare le mie competenze tecniche e costruire
-un archivio di conoscenze applicabili alla difesa
-delle organizzazioni.
+Consolidare le mie competenze tecniche e costruire un archivio di conoscenze applicabili alla difesa delle organizzazioni.
 
 ---
 
