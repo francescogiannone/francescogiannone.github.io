@@ -1,0 +1,5 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <circle cx="128" cy="128" r="124" fill="#171b23" stroke="#738397" stroke-width="2"/>
+  <text x="128" y="156" text-anchor="middle" fill="#e1e6ed" font-family="Arial, sans-serif" font-size="96" font-weight="bold">FG</text>
+</svg>
