@@ -1,4 +1,3 @@
-
 ---
 title: Privacy
 icon: fas fa-shield-alt
