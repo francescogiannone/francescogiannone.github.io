@@ -24,11 +24,21 @@
   box-sizing: border-box;
 }
 
+/* Diagram sizing */
+
 .mermaid svg {
   display: block;
-  max-width: 100% !important;
-  height: auto !important;
+  width: 100%;
+  height: auto;
+  max-height: 600px;
   margin: 0 auto;
+}
+
+/* Prevent incorrect text wrapping */
+
+.mermaid .nodeLabel {
+  overflow-wrap: normal;
+  word-break: normal;
 }
 
 /* Readable arrows */
