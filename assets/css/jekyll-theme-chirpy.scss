@@ -1,0 +1,65 @@
+---
+---
+
+@use 'abstracts/variables' with (
+  $theme: '{{ site.theme_mode }}'
+);
+
+@use 'main
+{%- if jekyll.environment == 'production' -%}
+  .bundle
+{%- endif -%}
+';
+
+/* Mermaid - contrast and responsive layout */
+
+.mermaid {
+  background: #f5f7fb;
+  border: 1px solid #cbd5e1;
+  border-radius: 12px;
+  padding: 16px;
+  margin: 24px auto;
+  overflow-x: auto;
+  max-width: 100%;
+  box-sizing: border-box;
+}
+
+.mermaid svg {
+  display: block;
+  max-width: 100% !important;
+  height: auto !important;
+  margin: 0 auto;
+}
+
+/* Readable arrows */
+
+.mermaid .flowchart-link,
+.mermaid .messageLine0,
+.mermaid .messageLine1,
+.mermaid .actor-line {
+  stroke: #475569 !important;
+}
+
+.mermaid .arrowheadPath,
+.mermaid marker path {
+  fill: #475569 !important;
+  stroke: #475569 !important;
+}
+
+/* Readable labels */
+
+.mermaid .messageText,
+.mermaid .loopText,
+.mermaid .labelText {
+  fill: #172033 !important;
+  color: #172033 !important;
+}
+
+/* Mobile optimization */
+
+@media (max-width: 576px) {
+  .mermaid {
+    padding: 8px;
+    margin: 16px auto;
+  }
+}
